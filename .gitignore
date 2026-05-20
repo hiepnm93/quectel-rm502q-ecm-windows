@@ -1,0 +1,13 @@
+# NEVER commit private keys or proprietary binaries
+*.pfx
+*.cer
+*.sys
+*.cat
+
+# Quectel proprietary INFs (we only ship our patched qcecm.inf)
+qcfilter.inf
+qcmdm.inf
+qcser.inf
+
+# Logs
+*.log
